@@ -170,3 +170,4 @@ Voir `scripts/git_workflow_cheatsheet.txt`.
 - capture d'écran du run de `train.py`
 - PR sur GitHub (avec description + checklist)
 - tag `v0.1.0` visible sur GitHub
+Workflow testé
